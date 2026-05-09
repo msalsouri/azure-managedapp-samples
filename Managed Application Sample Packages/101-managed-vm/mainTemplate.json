@@ -52,7 +52,7 @@
         "subnetRef": "[concat(variables('vnetID'),'/subnets/', 'subnet1')]",
         "osTypeWindows": {
             "imageOffer": "WindowsServer",
-            "imageSku": "2016-Datacenter",
+            "imageSku": "2025-datacenter-azure-edition",
             "imagePublisher": "MicrosoftWindowsServer"
         }
     },
