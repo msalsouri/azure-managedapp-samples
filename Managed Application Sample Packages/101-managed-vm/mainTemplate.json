@@ -174,7 +174,7 @@
                 },
                 "osProfile": {
                     "computername": "[concat(parameters('vmNamePrefix'), '-app')]",
-                    "adminusername": "[parameters('username')]",
+                    "adminusername": "[parameters('userName')]",
                     "adminpassword": "[parameters('pwd')]"
                 },
                 "storageProfile": {
